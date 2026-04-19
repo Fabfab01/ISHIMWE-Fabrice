@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nelson Mandela</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #008cba;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    header button {
+      padding: 8px 15px;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      background-color: #005f7a;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .profile-img {
+      flex: 1 1 250px;
+      max-width: 300px;
+      display: flex;
+      align-items: center;
+    }
+
+    .profile-img img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+      object-fit: cover;
+    }
+
+    .info {
+      flex: 2 1 400px;
+    }
+
+    .info h2 {
+      margin-top: 0;
+      color: #008cba;
+    }
+
+    .quotes {
+      background-color: #e0f7fa;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    .quotes h3 {
+      margin-top: 0;
+    }
+
+    .quotes p {
+      margin: 10px 0;
+      font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .info {
+        flex: 1 1 100%;
+      }
+      
+      .profile-img {
+        max-width: 280px;
+      }
+    }
+
+/* Footer styles */
+.footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 2rem 5%;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-top: 3px solid #333;
+}
+
+.footer-left label {
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.footer-right {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-right a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-right a:hover {
+    color: #007bff;
+}
+
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    color: #888;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nelson MANDELA</h1>
+    <button onclick="goHome()">BACK HOME</button>
+  </header>
+
+  <div class="container">
+    <div class="profile-img">
+      <!-- USE YOUR IMAGE FILE NAME HERE -->
+      <img src="mandella.jpg" alt="Nelson Mandela">
+    </div>
+
+    <div class="info">
+      <h2>Nelson Mandela</h2>
+
+      <p><strong>Early Life:</strong> Born on July 18, 1918, in Mvezo, South Africa. He was raised in a royal family of the Thembu people and later studied law at the University of Fort Hare and the University of Witwatersrand.</p>
+
+      <p><strong>Struggle Against Apartheid:</strong> Mandela became a leader in the fight against apartheid, a system of racial segregation in South Africa. He joined the African National Congress (ANC) and led peaceful protests before later supporting armed resistance.</p>
+
+      <p><strong>Imprisonment:</strong> In 1962, Mandela was arrested and sentenced to life imprisonment. He spent 27 years in prison, mostly on Robben Island.</p>
+
+      <p><strong>Freedom & Presidency:</strong> He was released in 1990 and played a key role in ending apartheid. In 1994, he became South Africa’s first Black president.</p>
+
+      <p><strong>Nobel Prize:</strong> In 1993, Mandela was awarded the Nobel Peace Prize for his efforts to end apartheid and promote reconciliation.</p>
+
+      <p><strong>Death:</strong> Nelson Mandela passed away on December 5, 2013.</p>
+
+      <div class="quotes">
+        <h3>Quotes</h3>
+        <p>“It always seems impossible until it’s done.”</p>
+        <p>“Education is the most powerful weapon which you can use to change the world.”</p>
+        <p>“I never lose. I either win or learn.”</p>
+        <p>“A winner is a dreamer who never gives up.”</p>
+        <p>“Freedom is not merely to cast off one’s chains.”</p>
+        <p>“Resentment is like drinking poison and then hoping it will kill your enemies.”</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-left">
+        <label>FOLLOW US </label>
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+        </div>
+    </div>
+    
+    
+</footer>
+
+  <script>
+    function goHome() {
+      window.location.href = "index.html"; 
+    }
+  </script>
+
+</body>
+</html>

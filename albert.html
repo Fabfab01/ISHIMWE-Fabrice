@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albert Einstein</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #008cba;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    header button {
+      padding: 8px 15px;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      background-color: #005f7a;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .profile-img {
+      flex: 1 1 250px;
+      max-width: 300px;
+      display: flex;
+      align-items: center;
+    }
+
+    .profile-img img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+      object-fit: cover;
+    }
+
+    .info {
+      flex: 2 1 400px;
+    }
+
+    .info h2 {
+      margin-top: 0;
+      color: #008cba;
+    }
+
+    .quotes {
+      background-color: #e0f7fa;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    .quotes h3 {
+      margin-top: 0;
+    }
+
+    .quotes p {
+      margin: 10px 0;
+      font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .info {
+        flex: 1 1 100%;
+      }
+      
+      .profile-img {
+        max-width: 280px;
+      }
+    }
+
+/* Footer styles */
+.footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 2rem 5%;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-top: 3px solid #333;
+}
+
+.footer-left label {
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.footer-right {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-right a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-right a:hover {
+    color: #007bff;
+}
+
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    color: #888;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Albert EINCHTEIN</h1>
+    <button onclick="goHome()">BACK HOME</button>
+  </header>
+
+  <div class="container">
+    <div class="profile-img">
+      <img src="albert.jpg" alt="Albert Einstein">
+    </div>
+    <div class="info">
+      <h2>Albert Einstein</h2>
+      <p><strong>Early Life:</strong> Born on March 14, 1879, in Ulm, Germany. Grew up in Munich. He was curious and loved mathematics and physics from a young age. Later moved to Switzerland and studied at the Swiss Federal Polytechnic (now ETH Zurich).</p>
+      <p><strong>Major Discoveries:</strong> In 1905, known as his “miracle year,” he published four important scientific papers. He introduced the famous equation: E = mc². In 1915, he completed the General Theory of Relativity, explaining how gravity works.</p>
+      <p><strong>Nobel Prize:</strong> In 1921, Einstein won the Nobel Prize in Physics for his explanation of the photoelectric effect, which helped develop modern electronics.</p>
+      <p><strong>Later Life:</strong> In 1933, he moved to the United States to escape Nazi rule in Germany. He worked at the Institute for Advanced Study in Princeton.</p>
+      <p><strong>Death:</strong> Einstein died on April 18, 1955, in Princeton.</p>
+
+      <div class="quotes">
+        <h3>Quotes</h3>
+        <p>“Imagination is more important than knowledge.”</p>
+        <p>“Life is like riding a bicycle. To keep your balance, you must keep moving.”</p>
+        <p>“Anyone who has never made a mistake has never tried anything new.”</p>
+        <p>“Try not to become a man of success, but rather to become a man of value.”</p>
+        <p>“I have no special talent. I am only passionately curious.”</p>
+        <p>“Peace cannot be kept by force; it can only be achieved by understanding.”</p>
+        <p>“The important thing is not to stop questioning.”</p>
+        <p>“In the middle of difficulty lies opportunity.”</p>
+        <p>“Education is what remains after one has forgotten what one has learned in school.”</p>
+        <p>“Logic will get you from A to B. Imagination will take you everywhere.”</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-left">
+        <label>FOLLOW US </label>
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+        </div>
+    </div>
+    
+    
+</footer>
+
+  <script>
+    function goHome() {
+      window.location.href = "index.html"; // Change to your home page URL
+    }
+  </script>
+
+</body>
+</html>
